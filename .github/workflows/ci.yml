@@ -40,12 +40,6 @@ jobs:
       - name: Run Astro Build
         run: pnpm astro build
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          name: artifact-${{ github.job }}
-          path: ./dist
-
   deploy:
     environment:
       name: github-pages
