@@ -43,8 +43,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: artifact-${{ github.job }}
           path: ./dist
-          overwrite: true
 
   deploy:
     environment:
